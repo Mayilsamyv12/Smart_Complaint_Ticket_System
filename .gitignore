@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+smart/charts/status_chart.png
+.vscode/
+.idea/
